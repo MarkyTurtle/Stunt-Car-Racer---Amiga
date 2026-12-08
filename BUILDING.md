@@ -12,7 +12,7 @@ The GitHub Actions run these steps on Windows and Linux (`.github/workflows/`; v
 
 | Tool | Needed for | Notes |
 |---|---|---|
-| [vasm](http://sun.hasenbraten.de/vasm/) (`vasmm68k_mot`), the 68000 assembler with Motorola syntax | every build | Build it from its source: `git clone https://github.com/StarWolf3000/vasm-mirror.git vasm`, then `make CPU=m68k SYNTAX=mot` (Linux) or `nmake /f Makefile.Win32 CPU=m68k SYNTAX=mot` (Windows, in a Visual Studio x64 Native Tools prompt). Tested with vasm 2.0f. Put it on the PATH, or set `VASM` to its full path |
+| [vasm](http://sun.hasenbraten.de/vasm/) (`vasmm68k_mot`), the 68000 assembler with Motorola syntax | every build | Build it from its source: download *Last release source* (`vasm.tar.gz`) from its site (while that returns 404, the Internet Archive's copy, which the workflows use: `https://web.archive.org/web/20260903181534id_/http://sun.hasenbraten.de/vasm/release/vasm.tar.gz`) and `tar xzf vasm.tar.gz`, then `make CPU=m68k SYNTAX=mot` (Linux) or `nmake /f Makefile.Win32 CPU=m68k SYNTAX=mot` (Windows, in a Visual Studio x64 Native Tools prompt). Tested with vasm 2.0f. Put it on the PATH, or set `VASM` to its full path |
 | [Python](https://www.python.org/) 3 | the builds, the tools, the tests | Tested with Python 3.11 and 3.13 |
 | Python packages | the tools and tests (not the builds) | `pip install -r original/requirements.txt -r enhanced/requirements.txt` |
 | An Amiga emulator and a Kickstart ROM | playing the disks | [WinUAE](https://www.winuae.net/), [FS-UAE](https://fs-uae.net/) or [Amiberry](https://github.com/BlitterStudio/amiberry) |
